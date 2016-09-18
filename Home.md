@@ -1,4 +1,4 @@
-[timeago.js](http://timeago.org/) WIKI:
+# [timeago.js](http://timeago.org/) WIKI:
 
 ## Documents
 
